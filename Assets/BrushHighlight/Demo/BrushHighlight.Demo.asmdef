@@ -1,0 +1,1 @@
+{ "name": "BrushHighlight.Demo", "references": ["BrushHighlight", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"] }

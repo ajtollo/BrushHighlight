@@ -1,0 +1,1 @@
+{ "name": "BrushHighlight.Editor", "references": ["BrushHighlight", "BrushHighlight.Demo", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"], "includePlatforms": ["Editor"] }
