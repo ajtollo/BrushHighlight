@@ -6,7 +6,7 @@ Hand-painted marks that paint themselves in behind buttons and text.
 
 The demo is a ramen shop order sheet.
 
-**[See it moving and read the guide](https://claude.ai/artifact/SzBFzU7QzjyhRjT73rabr7#brush-highlight)**
+**[See it moving and read the guide](https://khesir-tech-art-packs.vercel.app/#brush-highlight)**
 
 ## Looks
 
